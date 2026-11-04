@@ -27,8 +27,8 @@ An AI-powered exam-prep study agent with **150+ active users**. Students upload 
 * **Launch Video:** [LearnX Launch Video](https://youtu.be/u1BplKvekjc)
 <img width="1440" height="960" alt="LearnX" src="./assets/learnx.png" />
 
-**[Noah's Piano Journey](https://www.youtube.com/@NoahsPianoJourney?sub_confirmation=1)**
-Alongside software engineering, I manage a YouTube channel focused on musical performance, tutorials, and creative growth. I produce piano tutorials and document my musical progress, cultivating a community of over 7,000 subscribers.
+**[Noah's Piano Journey](https://www.youtube.com/@PianoWithNoah?sub_confirmation=1)**
+Alongside software engineering, I manage a YouTube channel focused on musical performance, tutorials, and creative growth. I produce piano tutorials and document my musical progress, cultivating a community of over 9,700 subscribers.
 <img width="1440" height="960" alt="Noah's Piano Journey" src="./assets/piano-journey.png" />
 
 ---
@@ -82,6 +82,6 @@ Alongside software engineering, I manage a YouTube channel focused on musical pe
 -   **LearnX:** [learnx.pro](https://www.learnx.pro)
 -   **Email:** [noahzh52@outlook.com](mailto:noahzh52@outlook.com) | [noahzh52@gmail.com](mailto:noahzh52@gmail.com)
 -   **LinkedIn:** [Noah Zixin Zhang](https://www.linkedin.com/in/noah-zixin-zhang-656a13367/)
--   **YouTube:** [Noah's Piano Journey](https://www.youtube.com/@NoahsPianoJourney?sub_confirmation=1)
+-   **YouTube:** [Noah's Piano Journey](https://www.youtube.com/@PianoWithNoah?sub_confirmation=1)
 -   **X (Twitter):** [@Learnmore_smart](https://x.com/Learnmore_smart)
 -   **Instagram:** [@learnmore_smart](https://www.instagram.com/learnmore_smart/)
