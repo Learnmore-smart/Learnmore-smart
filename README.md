@@ -1,12 +1,12 @@
 <div align="center">
   <h1>Noah Zhang</h1>
-  <p><strong>Software Developer | Creator of LearnX and Overtake | Content Creator</strong></p>
+  <p><strong>Software Developer | Creator of Supastack, SpinShare &amp; LearnX | Content Creator</strong></p>
   <p>Montreal, QC, Canada</p>
 </div>
 
 <div align="center">
   <p>
-    I am a software developer and a Pure &amp; Applied Science student at Marianopolis College. I specialize in building impactful software, mastering new technologies, and documenting my development journey. I am currently open to collaborating on innovative engineering projects.
+    I am a software developer and a Pure &amp; Applied Science student at Marianopolis College. I specialize in building high-polish web, mobile, and native desktop products, architecting resilient systems, and documenting my engineering journey. I am always open to collaborating on ambitious engineering projects.
   </p>
 </div>
 
@@ -14,37 +14,54 @@
 
 ### Projects &amp; Ventures
 
-**[LearnX](https://www.learnx.pro)**
-Since June 2025 I have been building LearnX, an exam-prep study agent. Upload lecture slides, notes, or PDFs and it builds an Exam Sprint: ordered study units, course-grounded practice, spaced review, and a Final Prediction. The public site is on an early-access waitlist while the product is rebuilt around agents.
-* **Launch Video:** [LearnX Launch Video](https://youtu.be/u1BplKvekjc)
-<img width="1440" height="960" alt="LearnX" src="https://github.com/user-attachments/assets/801de846-d12c-421e-ba8e-0b533333c2d9" />
+**[Supastack](https://supastack.dev)**
+A production-grade, multi-platform foundation for AI SaaS products — a Next.js web app, Expo mobile app, and Tauri 2 + Rust desktop shell over shared TypeScript packages for auth, billing, AI, jobs, email, and storage. Ships multi-tenant workspaces with Postgres RLS, a selectable Better Auth / Auth.js engine, eight billing providers (Stripe, Paddle, Polar, Lemon Squeezy, Creem, Dodo, Whop, PayPal), encrypted BYOK AI with usage budgets, a workspace CMS and commerce module, cron-scheduled background jobs, and a themeable block library localized into 13 locales.
+<img width="1440" height="960" alt="Supastack" src="./assets/supastack.png" />
 
-**[Overtake](https://overtake.bid)**
-A weekly-reset live ranking board. Indie hackers pay from $1 to overtake a rank (Cover / Featured / Top 10 / Listed). 75% of net bids go into ads promoting ranked projects. Checkout reads like “Overtake #3 for $12”. Not a contest and not a prize pool.
+**[SpinShare](https://spinshare.dev)**
+A fast, offline-first Windows utility for radial file conversion and instant media tools, built with Tauri 2 and Rust. Mid-drag, a tap of Shift, Ctrl, or Alt opens a wheel under the cursor — convert between image, video, audio, PDF, document, spreadsheet, CAD, and archive formats, or fire instant tools like compress, trim, redact, and split — all processed locally via bundled FFmpeg and PDFium. Distributed on the Microsoft Store with a one-time lifetime license.
+<img width="1440" height="960" alt="SpinShare" src="./assets/spinshare.png" />
+
+**[LearnX](https://www.learnx.pro)**
+An AI-powered exam-prep study agent with **150+ active users**. Students upload lecture slides, syllabi, notes, or PDFs, and LearnX builds a personalized Exam Sprint: ordered study units, course-grounded practice simulations, adaptive spaced review, and predictive final performance scoring.
+* **Launch Video:** [LearnX Launch Video](https://youtu.be/u1BplKvekjc)
+<img width="1440" height="960" alt="LearnX" src="./assets/learnx.png" />
 
 **[Noah's Piano Journey](https://www.youtube.com/@NoahsPianoJourney?sub_confirmation=1)**
-Alongside software development, I manage a YouTube channel focused on musical performance and education. I produce piano tutorials and document my musical progress, having cultivated a community of over 7,000 subscribers.
-<img width="1440" height="960" alt="Noah's Piano Journey" src="https://github.com/user-attachments/assets/e7e73c81-5066-448f-be70-99c0fe303a92" />
+Alongside software engineering, I manage a YouTube channel focused on musical performance, tutorials, and creative growth. I produce piano tutorials and document my musical progress, cultivating a community of over 7,000 subscribers.
+<img width="1440" height="960" alt="Noah's Piano Journey" src="./assets/piano-journey.png" />
 
 ---
 
 ### Technical Skills
 
 <p align="center">
+  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
+  </a>
   <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/>
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40"/>
+  </a>
+  <a href="https://nextjs.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="40" height="40"/>
+  </a>
+  <a href="https://tauri.app/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tauri/tauri-original.svg" alt="Tauri" width="40" height="40"/>
+  </a>
+  <a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" alt="Rust" width="40" height="40"/>
   </a>
   <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40"/>
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
   </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
+  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"/>
   </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/>
+  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="40" height="40"/>
   </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/>
+  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
   </a>
 </p>
 
@@ -52,15 +69,16 @@ Alongside software development, I manage a YouTube channel focused on musical pe
 
 ### Background
 
--   **Education:** Pure &amp; Applied Science program at Marianopolis College.
--   **Languages:** Fluent in English, French, and Chinese; conversational in Spanish.
+-   **Education:** Pure &amp; Applied Science program at Marianopolis College (Montreal, QC).
+-   **Languages:** Fluent in English, French, and Chinese (Mandarin); conversational in Spanish.
 -   **Interests:** Beyond programming, I am a multi-instrumentalist (piano, guitar, drums) and maintain an active lifestyle through basketball and ice skating.
 
 ---
 
 ### Contact &amp; Links
 
--   **Overtake:** [overtake.bid](https://overtake.bid)
+-   **Supastack:** [supastack.dev](https://supastack.dev)
+-   **SpinShare:** [spinshare.dev](https://spinshare.dev)
 -   **LearnX:** [learnx.pro](https://www.learnx.pro)
 -   **Email:** [noahzh52@outlook.com](mailto:noahzh52@outlook.com) | [noahzh52@gmail.com](mailto:noahzh52@gmail.com)
 -   **LinkedIn:** [Noah Zixin Zhang](https://www.linkedin.com/in/noah-zixin-zhang-656a13367/)
