@@ -83,5 +83,5 @@ Alongside software engineering, I manage a YouTube channel focused on musical pe
 -   **Email:** [noahzh52@outlook.com](mailto:noahzh52@outlook.com) | [noahzh52@gmail.com](mailto:noahzh52@gmail.com)
 -   **LinkedIn:** [Noah Zixin Zhang](https://www.linkedin.com/in/noah-zixin-zhang-656a13367/)
 -   **YouTube:** [Noah's Piano Journey](https://www.youtube.com/@PianoWithNoah?sub_confirmation=1)
--   **X (Twitter):** [@Learnmore_smart](https://x.com/Learnmore_smart)
+-   **X (Twitter):** [@Learnmore_smart](https://x.com/noah_z_zhang)
 -   **Instagram:** [@learnmore_smart](https://www.instagram.com/learnmore_smart/)
