@@ -16,20 +16,20 @@
 
 **[Supastack](https://supastack.dev)**
 A production-grade, multi-platform foundation for AI SaaS products — a Next.js web app, Expo mobile app, and Tauri 2 + Rust desktop shell over shared TypeScript packages for auth, billing, AI, jobs, email, and storage. Ships multi-tenant workspaces with Postgres RLS, a selectable Better Auth / Auth.js engine, eight billing providers (Stripe, Paddle, Polar, Lemon Squeezy, Creem, Dodo, Whop, PayPal), encrypted BYOK AI with usage budgets, a workspace CMS and commerce module, cron-scheduled background jobs, and a themeable block library localized into 13 locales.
-<img width="1440" height="960" alt="Supastack" src="./assets/supastack.png" />
+<img width="1440" height="960" alt="image" src="https://github.com/user-attachments/assets/265e675c-3950-4e90-a5ae-4f14f04ede57" />
 
 **[SpinShare](https://spinshare.dev)**
 A fast, offline-first Windows utility for radial file conversion and instant media tools, built with Tauri 2 and Rust. Mid-drag, a tap of Shift, Ctrl, or Alt opens a wheel under the cursor — convert between image, video, audio, PDF, document, spreadsheet, CAD, and archive formats, or fire instant tools like compress, trim, redact, and split — all processed locally via bundled FFmpeg and PDFium. Distributed on the Microsoft Store with a one-time lifetime license.
-<img width="1440" height="960" alt="SpinShare" src="./assets/spinshare.png" />
+<img width="1440" height="960" alt="image" src="https://github.com/user-attachments/assets/a55d8a21-078c-4e0a-8fc6-40b2ea127a57" />
 
 **[LearnX](https://www.learnx.pro)**
 An AI-powered exam-prep study agent with **150+ active users**. Students upload lecture slides, syllabi, notes, or PDFs, and LearnX builds a personalized Exam Sprint: ordered study units, course-grounded practice simulations, adaptive spaced review, and predictive final performance scoring.
 * **Launch Video:** [LearnX Launch Video](https://youtu.be/u1BplKvekjc)
-<img width="1440" height="960" alt="LearnX" src="./assets/learnx.png" />
+<img width="1440" height="960" alt="image" src="https://github.com/user-attachments/assets/75a987a8-17fe-4f0f-8c0d-d89ca6431e2c" />
 
 **[Noah's Piano Journey](https://www.youtube.com/@PianoWithNoah?sub_confirmation=1)**
-Alongside software engineering, I manage a YouTube channel focused on musical performance, tutorials, and creative growth. I produce piano tutorials and document my musical progress, cultivating a community of over 9,700 subscribers.
-<img width="1440" height="960" alt="Noah's Piano Journey" src="./assets/piano-journey.png" />
+Alongside software engineering, I manage a YouTube channel focused on musical performance, tutorials, and creative growth. I produce piano tutorials and document my musical progress, cultivating a community of over 10,000 subscribers.
+<img width="1440" height="960" alt="image" src="https://github.com/user-attachments/assets/42c9ad88-122e-4c4d-908f-20c3343e7de9" />
 
 ---
 
@@ -76,7 +76,7 @@ Alongside software engineering, I manage a YouTube channel focused on musical pe
 ---
 
 ### Contact &amp; Links
-
+-   **SupaSEO:** [supaseo.dev](https://supaseo.dev)
 -   **Supastack:** [supastack.dev](https://supastack.dev)
 -   **SpinShare:** [spinshare.dev](https://spinshare.dev)
 -   **LearnX:** [learnx.pro](https://www.learnx.pro)
