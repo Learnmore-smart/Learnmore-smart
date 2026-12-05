@@ -23,7 +23,7 @@ A fast, offline-first Windows utility for radial file conversion and instant med
 <img width="1440" height="960" alt="image" src="https://github.com/user-attachments/assets/a55d8a21-078c-4e0a-8fc6-40b2ea127a57" />
 
 **[LearnX](https://www.learnx.pro)**
-An AI-powered exam-prep study agent with **150+ active users**. Students upload lecture slides, syllabi, notes, or PDFs, and LearnX builds a personalized Exam Sprint: ordered study units, course-grounded practice simulations, adaptive spaced review, and predictive final performance scoring.
+An AI-powered exam-prep study agent with **100+ users**. Students upload lecture slides, syllabi, notes, or PDFs, and LearnX builds a personalized Exam Sprint: ordered study units, course-grounded practice simulations, adaptive spaced review, and predictive final performance scoring.
 * **Launch Video:** [LearnX Launch Video](https://youtu.be/u1BplKvekjc)
 <img width="1440" height="960" alt="image" src="https://github.com/user-attachments/assets/75a987a8-17fe-4f0f-8c0d-d89ca6431e2c" />
 
